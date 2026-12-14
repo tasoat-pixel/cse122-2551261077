@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background: #ffffff;
+}
+
+/* Dải tiêu đề */
+header {
+    background: #2E7D32;
+    text-align: center;
+    padding: 18px;
+}
+
+header h1 {
+    margin: 0;
+    color: #FFEB3B;
+    font-size: 28px;
+}
+
+/* Đoạn dẫn nhập */
+.dan-nhap {
+    color: #1b5e20;
+    font-style: italic;
+    padding: 14px 24px;
+    margin: 0;
+    border-bottom: 1px solid #e0e6df;
+}
+
+/* Lưới 3 cột x 2 hàng */
+.luoi-ky-quan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
+
+/* Thẻ kỳ quan */
+.the {
+    border: 1px solid #e0e6df;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.the img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 3px solid #2E7D32;
+}
+
+.the h2 {
+    color: #2E7D32;
+    font-size: 17px;
+    margin: 12px 12px 6px;
+}
+
+.the p {
+    margin: 0 12px 14px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Thu gọn khi màn hình nhỏ */
+@media (max-width: 800px) {
+    .luoi-ky-quan {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .luoi-ky-quan {
+        grid-template-columns: 1fr;
+    }
+}
