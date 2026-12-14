@@ -1,0 +1,54 @@
+body {
+  font-family: "Times New Roman", serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+/* Bố cục 2 cột */
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+/* Nhãn tiêu đề mục */
+.nhan-muc {
+  display: inline-block;
+  background-color: #FFC0CB;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 4px 10px;
+  margin: 0 0 8px;
+}
+
+/* Danh sách */
+.ds-vuong,
+.ds-tron {
+  line-height: 1.9;
+}
+
+.ds-vuong {
+  list-style-type: square;
+}
+
+.ds-tron {
+  list-style-type: circle;
+}
+
+/* Dòng bản quyền */
+.ban-quyen {
+  color: #0000EE;
+  text-decoration: underline;
+  text-align: center;
+}
+.cot-trai img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
