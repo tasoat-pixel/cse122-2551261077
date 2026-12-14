@@ -1,0 +1,136 @@
+/* ===== Nền trang ===== */
+body {
+  margin: 0;
+  padding: 30px 16px;
+  background: #f2f2f2;
+  font-family: Arial, "Segoe UI", sans-serif;
+  color: #222222;
+  line-height: 1.5;
+}
+
+/* ===== Khung trang: rộng 860px, nền trắng, đổ bóng 0 12px 30px rgba(0,0,0,0.15) ===== */
+.khung-km {
+  box-sizing: border-box;
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Dải tiêu đề chính: nền đỏ, chữ trắng, căn giữa ===== */
+header {
+  background: #C8102E;
+  color: #FFFFFF;
+  padding: 14px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+/* ===== Dải tiêu đề phụ: nền hồng nhạt, chữ đỏ in đậm, căn giữa ===== */
+.dai-phu {
+  background: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+}
+
+/* ===== Bố cục 2 cột có vạch phân cách dọc ở giữa: 1fr 1px 1fr ===== */
+.than-km {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  column-gap: 20px;
+  padding: 20px 24px;
+}
+
+.vach {
+  background: #d9d9d9;
+}
+
+/* Cột trái: "Cách thức nhận giải" nằm dưới cùng của cột */
+.cot-trai {
+  align-self: end;
+}
+
+/* ===== Tiêu đề mục ===== */
+.cot h2 {
+  font-size: 16px;
+  color: #C8102E;
+  margin: 14px 0 6px;
+}
+
+.cot h2::before {
+  content: "\25A1  ";
+}
+
+.cot-trai h2 {
+  margin-top: 0;
+}
+
+.cot-phai h2:first-of-type {
+  margin-top: 0;
+}
+
+.cot p {
+  margin: 0 0 8px;
+}
+
+.cot ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.cot li {
+  margin-bottom: 6px;
+}
+
+/* ===== Cột phải: chữ bên trái, ảnh bên phải (flex), chữ luôn hẹp hơn cột ===== */
+.cot-phai {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cot-phai .noi-dung {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 230px;
+}
+
+.anh-sp {
+  flex: 0 0 150px;
+  width: 150px;
+  height: auto;
+}
+
+/* ===== Responsive: màn hình hẹp thì xếp dọc, ẩn vạch ===== */
+@media (max-width: 700px) {
+  .khung-km {
+    width: auto;
+  }
+
+  .than-km {
+    grid-template-columns: 1fr;
+  }
+
+  .vach {
+    display: none;
+  }
+
+  .cot-trai {
+    align-self: auto;
+  }
+
+  .cot-phai {
+    flex-direction: column;
+  }
+
+  .cot-phai .noi-dung {
+    max-width: none;
+  }
+}
