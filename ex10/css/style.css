@@ -1,0 +1,145 @@
+/* ===== Nền trang ===== */
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background: #eef2f5;
+  font-family: Arial, "Segoe UI", sans-serif;
+  color: #222222;
+  line-height: 1.5;
+}
+
+/* ===== Khung thẻ form: rộng 660px, bo góc 12px, nền trắng, đổ bóng, ẩn tràn ===== */
+.the-form {
+  box-sizing: border-box;
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Đầu thẻ: nền xanh #0f766e, chữ trắng, padding 20px 26px ===== */
+.the-form header {
+  background: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+/* ===== Vùng form ===== */
+.the-form form {
+  padding: 22px 26px 26px;
+}
+
+/* ===== Hàng 2 cột: 1fr 1fr, khoảng cách 16px ===== */
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Mỗi ô nhập: nhãn phía trên, ô nhập phía dưới */
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.o-nhap label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.o-nhap input,
+.o-nhap select,
+.o-nhap textarea {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 9px 11px;
+  border: 1px solid #c9d2db;
+  border-radius: 6px;
+  background: #FFFFFF;
+}
+
+.o-nhap input:focus,
+.o-nhap select:focus,
+.o-nhap textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.o-nhap textarea {
+  resize: vertical;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ===== Hộp kiểm kèm nhãn ===== */
+.o-chon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.o-chon input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #0f766e;
+}
+
+/* ===== Hai nút bấm ===== */
+.nhom-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.nhom-nut button {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Nút gửi: nền #0f766e, chữ trắng */
+.nhom-nut button[type="submit"] {
+  background: #0f766e;
+  color: #FFFFFF;
+}
+
+/* Nút nhập lại: nền xám nhạt #e2e8f0 */
+.nhom-nut button[type="reset"] {
+  background: #e2e8f0;
+  color: #333333;
+}
+
+.nhom-nut button:hover {
+  opacity: 0.9;
+}
+
+/* ===== Responsive: màn hình hẹp thì hàng 2 cột xếp dọc ===== */
+@media (max-width: 600px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+  }
+}
