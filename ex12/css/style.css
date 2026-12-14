@@ -1,0 +1,106 @@
+/* ===== Nền trang: ảnh nền lặp Nen.gif ===== */
+body.khung-bai {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: url("../images/Nen.gif") repeat;
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+/* ===== Khung chính: nền trắng trong suốt 0.94, bo góc 10px, đổ bóng ===== */
+.khung-chinh {
+  width: 420px;
+  max-width: 100%;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* ===== Tờ lịch bloc: viền 1px #ccc, nền trắng ===== */
+.to-lich {
+  border: 1px solid #cccccc;
+  background: #FFFFFF;
+  padding: 16px;
+}
+
+.to-lich .nam {
+  color: #C62828;
+  font-size: 14px;
+}
+
+.to-lich .thang {
+  color: #1565C0;
+  font-size: 18px;
+}
+
+/* Số ngày: đỏ, rất lớn 52px, in đậm */
+.to-lich .ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.to-lich .thu {
+  color: #1565C0;
+  font-size: 18px;
+}
+
+/* ===== Dòng lời chào: nghiêng, chữ đỏ #C62828, cỡ 17px, margin 16px 0 ===== */
+.chao {
+  font-style: italic;
+  color: #C62828;
+  font-size: 17px;
+  margin: 16px 0;
+}
+
+/* ===== Biểu mẫu tra cứu: viền xanh 2px, bo góc 8px, flex căn giữa ===== */
+#form-lich {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+#form-lich label {
+  font-size: 14px;
+  color: #333333;
+}
+
+#form-lich input {
+  width: 64px;
+  padding: 6px;
+  font-size: 14px;
+  text-align: center;
+  border: 1px solid #c9d2db;
+  border-radius: 4px;
+}
+
+#form-lich button {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #FFFFFF;
+  background: #546E7A;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#form-lich button:hover {
+  opacity: 0.9;
+}
+
+/* Cảnh báo khi nhập ngày không hợp lệ */
+.chao.loi {
+  color: #b71c1c;
+}
