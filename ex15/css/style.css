@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f172a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Vỏ máy tính: rộng 320px, nền #111827, bo góc 16px, đổ bóng sâu */
+.may-tinh {
+  width: 320px;
+  background: #111827;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình: nền xanh rêu tối, chữ xanh lá sáng, monospace, căn phải */
+.man-hinh {
+  background: #022c22;
+  color: #4ade80;
+  font-family: monospace;
+  text-align: right;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  min-height: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  font-size: 16px;
+  min-height: 22px;
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+/* Bàn phím lưới 4 cột */
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.nut {
+  height: 56px;
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  transition: filter 0.1s, transform 0.05s;
+}
+
+.nut:hover {
+  filter: brightness(1.15);
+}
+
+.nut:active {
+  transform: scale(0.95);
+}
+
+.nut:focus-visible {
+  outline: 3px solid #4ade80;
+  outline-offset: 2px;
+}
+
+/* Nút số và dấu chấm */
+.nut-so {
+  background: #25313f;
+}
+
+/* Nút số 0 kéo dài 2 cột */
+.nut-khong {
+  grid-column: span 2;
+}
+
+/* Nút phép tính: + − × ÷ % ( ) */
+.nut-phep-tinh {
+  background: #0d6efd;
+}
+
+/* Nút C: xóa sạch màn hình */
+.nut-chuc-nang {
+  background: #dc2626;
+}
+
+/* Nút = : tính kết quả, trải rộng hàng cuối */
+.nut-bang {
+  background: #16a34a;
+  grid-column: span 4;
+}
