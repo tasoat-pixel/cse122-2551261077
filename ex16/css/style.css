@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Khung ứng dụng: rộng 600px, nền trắng, bo góc 12px, đổ bóng */
+.ung-dung {
+  width: 600px;
+  max-width: 100%;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 34px rgba(0, 0, 0, 0.2);
+}
+
+/* Phần đầu: nền tím đậm, chữ trắng */
+.ung-dung header {
+  background: #6d28d9;
+  color: #FFFFFF;
+  padding: 18px 24px;
+}
+
+.ung-dung header h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+
+.ung-dung header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Thanh nhập: ô input giãn đều, nút Thêm màu tím */
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.thanh-nhap input:focus {
+  outline: 2px solid #6d28d9;
+  border-color: transparent;
+}
+
+.nut-them {
+  background: #6d28d9;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.nut-them:hover {
+  filter: brightness(1.1);
+}
+
+/* Danh sách công việc */
+#danh-sach {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#danh-sach li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  border-bottom: 1px dashed #ede9fe;
+  cursor: pointer;
+  user-select: none;
+}
+
+#danh-sach li:last-child {
+  border-bottom: none;
+}
+
+#danh-sach li:hover {
+  background: #faf5ff;
+}
+
+/* Ô đánh dấu vuông bo góc, nằm bên trái */
+.o-kiem {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  border: 2px solid #9ca3af;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Tên công việc, nằm giữa */
+.noi-dung {
+  flex: 1;
+  font-size: 15px;
+  color: #1f2937;
+  word-break: break-word;
+}
+
+/* Trạng thái hoàn thành: ô tô tím, chữ gạch ngang và xám */
+#danh-sach li.done .o-kiem {
+  background: #6d28d9;
+  border-color: #6d28d9;
+}
+
+#danh-sach li.done .o-kiem::after {
+  content: "✓";
+}
+
+#danh-sach li.done .noi-dung {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Nút Xoá: nền hồng nhạt, chữ đỏ, nằm bên phải */
+.nut-xoa {
+  background: #fde2e2;
+  color: #b91c1c;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.nut-xoa:hover {
+  filter: brightness(0.95);
+}
+
+/* Chân danh sách: thống kê số việc chưa hoàn thành */
+.chan-trang {
+  padding: 12px 24px;
+  font-size: 14px;
+  color: #6b7280;
+  background: #faf5ff;
+  border-top: 1px solid #ede9fe;
+}
