@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  background: #fff7ed;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Khung biểu mẫu: rộng 560px, viền #fed7aa, bo góc 12px, nền trắng */
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 2px solid #fed7aa;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.the-dk h1 {
+  font-size: 22px;
+  margin: 0 0 4px;
+  color: #c2410c;
+}
+
+.mo-ta {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.nhom {
+  margin-bottom: 16px;
+}
+
+.nhom label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Ô nhập mặc định */
+.nhom input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.nhom input:focus {
+  border-color: #c2410c;
+}
+
+/* Ô nhập trạng thái lỗi */
+input.loi {
+  border: 2px solid #dc2626;
+  background: #fef2f2;
+}
+
+/* Ô nhập trạng thái đúng */
+input.ok {
+  border: 2px solid #16a34a;
+  background: #FFFFFF;
+}
+
+/* Thông báo dưới từng ô (hoặc thông báo chung) */
+.tb {
+  min-height: 0;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+/* Nút Đăng ký: nền #c2410c, chữ trắng, rộng 100%, bo góc 8px */
+.nut-dk {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  background: #c2410c;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut-dk:hover {
+  background: #9a3412;
+}
+
+.nut-dk:focus-visible,
+.nhom input:focus-visible {
+  outline: 3px solid #fdba74;
+  outline-offset: 2px;
+}
