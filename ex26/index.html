@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 26 - Đăng ký CLB Lập trình Web</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1 py-7">
+  <div class="container">
+    <div class="card club-card shadow-sm mx-auto">
+      <div class="card-header bg-success fg-contrast-success fw-bold fs-lg">
+        Đăng ký Câu lạc bộ Lập trình Web
+      </div>
+
+      <div class="card-body p-7">
+        <form id="frmClub" class="row g-5" data-bs-validate novalidate>
+
+          <!-- Hàng 1: họ tên và mã sinh viên -->
+          <div class="col-12 md:col-6 form-field">
+            <label for="hoTen" class="form-label fw-semibold">Họ và tên</label>
+            <input type="text" id="hoTen" name="hoTen" class="form-control"
+                   placeholder="Nguyễn Văn A" required>
+          </div>
+          <div class="col-12 md:col-6 form-field">
+            <label for="maSV" class="form-label fw-semibold">Mã sinh viên</label>
+            <input type="text" id="maSV" name="maSV" class="form-control"
+                   placeholder="2251172001" required>
+          </div>
+
+          <!-- Hàng 2: email và lớp -->
+          <div class="col-12 md:col-6 form-field">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <input type="email" id="email" name="email" class="form-control"
+                   placeholder="sv@tlu.edu.vn" required>
+          </div>
+          <div class="col-12 md:col-6 form-field">
+            <label for="lop" class="form-label fw-semibold">Lớp</label>
+            <select id="lop" name="lop" class="form-control" required>
+              <option value="">-- Chọn lớp --</option>
+              <option value="64KTPM1">64KTPM1</option>
+              <option value="64KTPM2">64KTPM2</option>
+              <option value="64KTPM3">64KTPM3</option>
+            </select>
+          </div>
+
+          <!-- Hàng 3: kỹ năng yêu thích (radio, nằm ngang) -->
+          <div class="col-12 form-field">
+            <p class="form-label fw-semibold mb-2">Kỹ năng yêu thích</p>
+            <div class="d-flex flex-wrap gap-7">
+              <label class="form-field-option">
+                <input type="radio" class="radio" name="kyNang" value="html-css" checked>
+                <span>HTML5 / CSS3</span>
+              </label>
+              <label class="form-field-option">
+                <input type="radio" class="radio" name="kyNang" value="javascript">
+                <span>JavaScript</span>
+              </label>
+              <label class="form-field-option">
+                <input type="radio" class="radio" name="kyNang" value="bootstrap">
+                <span>Bootstrap 6</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Hàng 4: mục tiêu tham gia -->
+          <div class="col-12 form-field">
+            <label for="mucTieu" class="form-label fw-semibold">Mục tiêu tham gia</label>
+            <textarea id="mucTieu" name="mucTieu" class="form-control" rows="3"
+                      placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+          </div>
+
+          <!-- Hàng 5: cam kết (checkbox) -->
+          <div class="col-12 form-field">
+            <label class="form-field-option">
+              <input type="checkbox" class="check" name="camKet" required checked>
+              <span>Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</span>
+            </label>
+          </div>
+
+          <!-- Hàng 6: nút bấm -->
+          <div class="col-12 text-end">
+            <button type="reset" class="btn-solid theme-secondary me-3">Nhập lại</button>
+            <button type="submit" class="btn-solid theme-success">Đăng ký ngay</button>
+          </div>
+        </form>
+
+        <!-- Hộp kết quả: ẩn cho đến khi đăng ký hợp lệ -->
+        <div id="ketQua" class="alert theme-success mt-5" role="alert" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
