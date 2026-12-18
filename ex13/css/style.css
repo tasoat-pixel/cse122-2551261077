@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 24px 16px;
+  background: #f1f2f6;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Khung đồng hồ nền đen #000000 */
+.khung-dong-ho {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 40px;
+  background: #000000;
+  border-radius: 8px;
+}
+
+/* Mỗi ảnh là một chữ số hoặc dấu hai chấm */
+.khung-dong-ho img {
+  height: 90px;
+  width: auto;
+  display: block;
+}
+
+/* Lời chào: khung trắng, chữ đỏ, nằm dưới đồng hồ */
+.loi-chao {
+  min-width: 480px;
+  padding: 32px 24px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 56px;
+  color: #dc2626;
+}
+
+@media (max-width: 600px) {
+  .loi-chao {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 36px;
+  }
+
+  .khung-dong-ho img {
+    height: 56px;
+  }
+}
