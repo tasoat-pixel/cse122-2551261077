@@ -1,0 +1,82 @@
+/* Bai 18: Bong dien dien & danh sach am thuc 2 cot */
+
+body {
+  font-family: "Noto Serif", Georgia, "Times New Roman", serif;
+  color: #333;
+  line-height: 1.7;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fffdf7;
+}
+
+/* Two-line main title */
+h1 {
+  color: #E65100;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+/* Article grid 2fr : 1fr */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Drop cap on first paragraph */
+.cot-bai p:first-of-type::first-letter {
+  color: #E65100;
+  font-size: 3rem;
+  font-weight: 700;
+  float: left;
+  line-height: 1;
+  margin: 4px 8px 0 0;
+}
+
+.cot-bai img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Sidebar box */
+.huong-vi {
+  margin-top: 32px;
+  border: 2px solid #2E7D32;
+  background: #f4fbf4;
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.huong-vi h2 {
+  color: #2E7D32;
+  font-style: italic;
+  font-size: 1.1rem;
+  margin: 0 0 8px;
+}
+
+/* Split 7 specialties into 2 columns */
+.huong-vi ul {
+  columns: 2;
+  column-gap: 24px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+@media (max-width: 600px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+  .huong-vi ul {
+    columns: 1;
+  }
+}
