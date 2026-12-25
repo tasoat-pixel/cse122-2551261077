@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.08" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="12"/>
+    </filter>
+  </svg>
+
+  <main>
+    <section class="khung-anh">
+      <img id="anh" class="anh fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
+      <p class="chu-anh">Special For You</p>
+    </section>
+
+    <nav class="thanh-nut">
+      <button class="nut active" data-fx="fx-gray">Gray</button>
+      <button class="nut" data-fx="fx-xray">Xray</button>
+      <button class="nut" data-fx="fx-invert">Invert</button>
+      <button class="nut" data-fx="fx-fliph">FlipH</button>
+      <button class="nut" data-fx="fx-flipv">FlipV</button>
+      <button class="nut" data-fx="fx-glow">Glow</button>
+      <button class="nut" data-fx="fx-shadow">Shadow</button>
+      <button class="nut" data-fx="fx-boldshadow">Bold Shadow</button>
+      <button class="nut" data-fx="fx-dropshadow">DropShadow</button>
+      <button class="nut" data-fx="fx-blur">Blur</button>
+      <button class="nut" data-fx="fx-wave">Wave</button>
+      <button class="nut" data-fx="fx-mask">Mask</button>
+      <button class="nut" data-fx="fx-alpha">Alpha</button>
+    </nav>
+  </main>
+
+  <script>
+    const anh = document.getElementById('anh');
+    const cacNut = document.querySelectorAll('.nut');
+
+    cacNut.forEach(function (nut) {
+      nut.addEventListener('click', function () {
+        cacNut.forEach(function (n) { n.classList.remove('active'); });
+        nut.classList.add('active');
+        anh.className = 'anh ' + nut.dataset.fx;
+      });
+    });
+  </script>
+</body>
+</html>
