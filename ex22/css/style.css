@@ -1,0 +1,117 @@
+/* Bảng biến màu - chế độ Sáng (mặc định) */
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+
+/* Chế độ Tối: ghi đè biến khi body có class .toi */
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--nen);
+  color: var(--chu);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Thanh đầu trang */
+.thanh-dau {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid var(--vien);
+  transition: border-color 0.3s ease;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 22px;
+  color: var(--nhan);
+  transition: color 0.3s ease;
+}
+
+/* Nút gạt hình viên thuốc */
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  border: none;
+  border-radius: 999px;
+  background: var(--vien);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.3s ease;
+}
+
+.cong-gat::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+body.toi .cong-gat {
+  background: var(--nhan);
+}
+
+body.toi .cong-gat::after {
+  transform: translateX(32px);
+}
+
+/* Nội dung */
+.noi-dung {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+/* Thẻ thông tin */
+.the {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.the h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  color: var(--nhan);
+  transition: color 0.3s ease;
+}
+
+.the p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.the code {
+  font-family: Consolas, "Courier New", monospace;
+  background: var(--vien);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.trang-thai {
+  margin-top: 20px;
+  font-size: 13px;
+  opacity: 0.8;
+}
