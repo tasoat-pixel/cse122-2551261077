@@ -1,0 +1,20 @@
+/* Nền xám nhạt cho cả trang */
+body.bg-1 {
+  background: #f5f7fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cho phép bảng cuộn ngang trên màn hình hẹp */
+.table-responsive {
+  border-radius: 0.5rem;
+}
+
+/* Hàng bảng: giữ chữ không xuống dòng ở cột mã sinh viên và lớp */
+.table td,
+.table th {
+  white-space: nowrap;
+}
+
+.table td:nth-child(3) {
+  white-space: normal;
+}
