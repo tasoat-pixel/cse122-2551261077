@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #222;
+  background: #fff;
+}
+
+/* Khung lưới 4 vùng */
+.khung-4-vung {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  min-height: 100vh;
+}
+
+/* Vùng banner trên cùng */
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  background: #C62828 url("../images/Nen_banner.jpg") center / cover no-repeat;
+  color: #fff;
+}
+
+.banner .logo {
+  height: 40px;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 20px;
+  color: #fff;
+}
+
+/* Vùng menu dọc bên trái */
+.menu-doc {
+  grid-area: menu;
+  background: linear-gradient(180deg, #C62828, #8E0000);
+  padding: 12px 0;
+}
+
+.menu-doc a {
+  display: block;
+  padding: 10px 14px;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 12px;
+}
+
+/* Vùng nội dung chính ở giữa */
+main {
+  grid-area: main;
+  background: #FFFFFF;
+  padding: 16px 20px;
+}
+
+main h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: #C62828;
+}
+
+.hop-vang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: #FFE082;
+  padding: 8px 14px;
+  border-radius: 4px;
+}
+
+.hop-vang a {
+  color: #333;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.khung-nd {
+  margin-top: 16px;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.khung-nd p {
+  margin: 0 0 10px;
+}
+
+.can-giua {
+  text-align: center;
+}
+
+/* Vùng quảng cáo bên phải */
+.quang-cao {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 10px;
+}
+
+.quang-cao img {
+  width: 100%;
+  height: auto;
+}
+
+/* Thiết bị di động: 1 cột */
+@media (max-width: 768px) {
+  .khung-4-vung {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .quang-cao {
+    flex-direction: row;
+  }
+
+  .quang-cao img {
+    width: auto;
+    flex: 1;
+  }
+}
