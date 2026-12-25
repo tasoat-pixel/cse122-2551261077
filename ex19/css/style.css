@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #faf7f2;
+  color: #333;
+  line-height: 1.7;
+}
+
+.bai-viet {
+  max-width: 880px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.bai-viet img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  font-family: "Noto Serif", "DejaVu Serif", serif;
+  font-weight: 700;
+  color: #C9A227;
+  font-size: 28px;
+  margin-top: 0;
+  text-shadow: 1px 1px 0 #fff, 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.noi-dung {
+  font-family: "Noto Serif", "DejaVu Serif", serif;
+  border: 2px dashed #E07B00;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.noi-dung p:last-child {
+  margin-bottom: 0;
+}
+
+.nhan-do {
+  color: #C62828;
+  font-weight: 700;
+}
