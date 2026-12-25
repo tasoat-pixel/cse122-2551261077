@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trình chiếu ảnh Carousel &amp; Tabs</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-1">
+    <div class="container">
+
+      <h1 class="text-primary fw-bold text-center">Khám phá điểm đến</h1>
+
+      <!-- Bộ trình chiếu ảnh -->
+      <div id="trinh" class="carousel carousel-overlay slide mt-7" data-bs-ride="carousel" data-bs-autoplay="true">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#trinh" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#trinh" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#trinh" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long">
+            <div class="carousel-caption">
+              <h5>Vịnh Hạ Long</h5>
+              <p>Kỳ quan thiên nhiên thế giới.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng">
+            <div class="carousel-caption">
+              <h5>Hang Sơn Đoòng</h5>
+              <p>Khám phá lòng đất kỳ vĩ.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Thác Bản Giốc">
+            <div class="carousel-caption">
+              <h5>Thác Bản Giốc</h5>
+              <p>Vẻ đẹp biên cương Việt Nam.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev btn-nut" type="button" data-bs-target="#trinh" data-bs-slide="prev">
+          <span class="carousel-control-icon" aria-hidden="true">&lsaquo;</span>
+          <span class="visually-hidden">Trước</span>
+        </button>
+        <button class="carousel-control-next btn-nut" type="button" data-bs-target="#trinh" data-bs-slide="next">
+          <span class="carousel-control-icon" aria-hidden="true">&rsaquo;</span>
+          <span class="visually-hidden">Tiếp</span>
+        </button>
+      </div>
+
+      <!-- Thanh chuyển đổi 3 tab -->
+      <ul class="nav nav-pills justify-content-center mt-9" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab1" type="button" role="tab">Giới thiệu</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab2" type="button" role="tab">Lịch trình</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab3" type="button" role="tab">Chi phí</button>
+        </li>
+      </ul>
+
+      <div class="tab-content bg-body border p-7 mt-5 rounded shadow-sm">
+        <div class="tab-pane show active" id="tab1" role="tabpanel">
+          <p class="mb-0">Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.</p>
+        </div>
+        <div class="tab-pane" id="tab2" role="tabpanel">
+          <p class="mb-0">Ngày 1: Hà Nội - Hạ Long. Ngày 2: Quảng Bình - Sơn Đoòng. Ngày 3: Cao Bằng - Bản Giốc.</p>
+        </div>
+        <div class="tab-pane" id="tab3" role="tabpanel">
+          <p class="mb-0">Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

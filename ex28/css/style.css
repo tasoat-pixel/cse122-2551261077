@@ -1,0 +1,188 @@
+/* ===== Nền trang và khung nội dung ===== */
+body {
+  margin: 0;
+  background: #FFFFFF;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bg-1 {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 2rem 1.5rem;
+  background: #f5f7fa;
+  border: 1px solid #dde3ea;
+  border-radius: 12px;
+}
+
+.bg-1 .container {
+  max-width: 900px;
+}
+
+.bg-1 h1 {
+  font-size: 2rem;
+}
+
+/* ===== Trình chiếu ảnh ===== */
+.carousel-overlay {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Các slide nằm thành một hàng ngang, mỗi slide chiếm đúng toàn bộ khung (scroll-snap) */
+.carousel-inner {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.carousel-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-item {
+  position: relative;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+.carousel-item img {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+/* Chú thích: giữa, cách đáy ảnh một khoảng để nhường chỗ cho chỉ mục */
+.carousel-caption {
+  position: absolute;
+  left: 50%;
+  right: auto;
+  top: auto;
+  bottom: 40px;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 80%;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+  margin: 0;
+  color: #FFFFFF;
+  line-height: 1.3;
+}
+
+.carousel-caption h5 {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.carousel-caption p {
+  font-size: 0.8rem;
+}
+
+/* Chỉ mục: giữa, sát đáy ảnh */
+.carousel-indicators {
+  position: absolute;
+  left: 50%;
+  right: auto;
+  bottom: 8px;
+  transform: translateX(-50%);
+  margin: 0;
+  z-index: 2;
+}
+
+/* Chấm chỉ mục: vòng tròn rỗng; mục đang chọn là viên thuốc đặc */
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  margin: 0 3px;
+  padding: 0;
+  border: 1.5px solid #FFFFFF;
+  border-radius: 50%;
+  background: transparent;
+  opacity: 1;
+  transition: width 0.3s ease;
+}
+
+.carousel-indicators .active {
+  width: 26px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  opacity: 1;
+}
+
+/* Nút lùi/tiến: tròn, nhỏ, giữa chiều cao ảnh, sát hai mép */
+.carousel-control-prev.btn-nut,
+.carousel-control-next.btn-nut {
+  position: absolute !important;
+  top: auto !important;
+  bottom: 8px !important;
+  inset-block-start: auto !important;
+  inset-block-end: 8px !important;
+  transform: none !important;
+  z-index: 3;
+  width: 32px;
+  height: 30px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #d0d5dd;
+  border-radius: 6px;
+  background: #FFFFFF;
+  box-shadow: none;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-control-prev.btn-nut {
+  left: 12px !important;
+  right: auto !important;
+}
+
+.carousel-control-next.btn-nut {
+  right: 12px !important;
+  left: auto !important;
+}
+
+.carousel-control-prev.btn-nut:hover,
+.carousel-control-next.btn-nut:hover {
+  background: #FFFFFF;
+}
+
+.carousel-control-prev.btn-nut .carousel-control-icon,
+.carousel-control-next.btn-nut .carousel-control-icon {
+  font-size: 1.4rem;
+  line-height: 1;
+  color: #333333;
+}
+
+/* ===== Thanh tab pills ===== */
+.nav-pills {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0;
+  margin: 2.25rem 0 0;
+  list-style: none;
+}
+
+/* ===== Nội dung tab ===== */
+.tab-content {
+  background: #FFFFFF;
+}
+
+/* ===== Màn hình hẹp ===== */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 240px;
+  }
+}
