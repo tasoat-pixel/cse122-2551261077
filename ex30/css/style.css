@@ -1,0 +1,20 @@
+/* =========================================================
+   Bài 30 — Bảng điều khiển quản trị Admin Dashboard
+   Bootstrap 6.0.0-alpha.2
+   ========================================================= */
+
+/* Giữ giao diện luôn ở bảng màu sáng như hình mẫu */
+:root {
+  color-scheme: light;
+}
+
+/* Thanh bên trái cố định 230px theo bảng thông số thiết kế */
+.sidebar {
+  width: 230px;
+  flex: 0 0 230px;
+}
+
+/* Chiều cao thanh tiến độ 6px theo yêu cầu đề bài */
+.progress {
+  --bs-progress-height: 6px;
+}
